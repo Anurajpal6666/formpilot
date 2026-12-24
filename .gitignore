@@ -1,0 +1,25 @@
+# Python & Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment & Secrets
+.env
+data/*.key
+data/.master_key
+
+# Local Runtime Data, Uploads, Previews & Databases (Never Commit User Data)
+data/formpilot.db
+data/formpilot.db-wal
+data/formpilot.db-shm
+data/uploads/
+data/documents/
+data/previews/
+data/backups/
+evaluation/results/
+*.log
+
+# Frontend Dependencies & Build Artifacts
+frontend/node_modules/
+frontend/dist/

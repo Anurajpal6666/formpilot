@@ -1,0 +1,242 @@
+[
+  {
+    "sample_name": "01_patient_intake_digital.pdf",
+    "document_category": "digital_pdf",
+    "expected_fields": [
+      {
+        "label": "Full Name *",
+        "extracted_text": "Jordan M. Ellis",
+        "required_status": "required",
+        "field_type": "text"
+      },
+      {
+        "label": "Date of Birth *",
+        "extracted_text": "1991-04-18",
+        "required_status": "required",
+        "field_type": "date"
+      },
+      {
+        "label": "Email Address *",
+        "extracted_text": "jordan.ellis@example.org",
+        "required_status": "required",
+        "field_type": "email"
+      },
+      {
+        "label": "Phone Number *",
+        "extracted_text": "(555) 014-8821",
+        "required_status": "required",
+        "field_type": "phone"
+      },
+      {
+        "label": "Middle Name (Optional)",
+        "extracted_text": "Morgan",
+        "required_status": "optional",
+        "field_type": "text"
+      },
+      {
+        "label": "Home Address *",
+        "extracted_text": "412 Oakridge Ave, Portland, OR 97205",
+        "required_status": "required",
+        "field_type": "address"
+      },
+      {
+        "label": "Insurance Group Number",
+        "extracted_text": "GRP-440219",
+        "required_status": "uncertain",
+        "field_type": "text"
+      },
+      {
+        "label": "Emergency Contact Phone *",
+        "extracted_text": "",
+        "required_status": "required",
+        "field_type": "phone"
+      },
+      {
+        "label": "Do you have known drug allergies?",
+        "extracted_text": "None",
+        "required_status": "uncertain",
+        "field_type": "select"
+      },
+      {
+        "label": "Consent to clinical treatment *",
+        "extracted_text": "Checked",
+        "required_status": "required",
+        "field_type": "checkbox"
+      },
+      {
+        "label": "Subscribe to clinic newsletter (Optional)",
+        "extracted_text": "Unchecked",
+        "required_status": "optional",
+        "field_type": "checkbox"
+      },
+      {
+        "label": "Patient Signature *",
+        "extracted_text": "Jordan M. Ellis",
+        "required_status": "required",
+        "field_type": "signature"
+      }
+    ]
+  },
+  {
+    "sample_name": "02_employment_application_scanned.png",
+    "document_category": "scanned_png",
+    "expected_fields": [
+      {
+        "label": "Applicant Name *",
+        "extracted_text": "Avery Chen",
+        "required_status": "required",
+        "field_type": "text"
+      },
+      {
+        "label": "Email Address *",
+        "extracted_text": "avery.chen@example.net",
+        "required_status": "required",
+        "field_type": "email"
+      },
+      {
+        "label": "Phone Number *",
+        "extracted_text": "555-019-3340",
+        "required_status": "required",
+        "field_type": "phone"
+      },
+      {
+        "label": "Available Start Date *",
+        "extracted_text": "2026-06-01",
+        "required_status": "required",
+        "field_type": "date"
+      },
+      {
+        "label": "Preferred Department",
+        "extracted_text": "Operations",
+        "required_status": "uncertain",
+        "field_type": "select"
+      },
+      {
+        "label": "LinkedIn Profile (Optional)",
+        "extracted_text": "linkedin.com/in/avery-chen-demo",
+        "required_status": "optional",
+        "field_type": "text"
+      },
+      {
+        "label": "Applicant Signature *",
+        "extracted_text": "",
+        "required_status": "required",
+        "field_type": "signature"
+      },
+      {
+        "label": "Eligible to work in country *",
+        "extracted_text": "Checked",
+        "required_status": "required",
+        "field_type": "checkbox"
+      },
+      {
+        "label": "Require relocation assistance (Optional)",
+        "extracted_text": "Unchecked",
+        "required_status": "optional",
+        "field_type": "checkbox"
+      }
+    ]
+  },
+  {
+    "sample_name": "03_scholarship_mixed_2page.pdf",
+    "document_category": "mixed_pdf",
+    "expected_fields": [
+      {
+        "label": "Full Name *",
+        "extracted_text": "Samira Patel",
+        "required_status": "required",
+        "field_type": "text"
+      },
+      {
+        "label": "Student ID *",
+        "extracted_text": "STU-88412",
+        "required_status": "required",
+        "field_type": "id_number"
+      },
+      {
+        "label": "Email Address *",
+        "extracted_text": "samira.patel@example.edu",
+        "required_status": "required",
+        "field_type": "email"
+      },
+      {
+        "label": "Current GPA *",
+        "extracted_text": "3.85",
+        "required_status": "required",
+        "field_type": "number"
+      },
+      {
+        "label": "Additional Notes (Optional)",
+        "extracted_text": "First-generation applicant",
+        "required_status": "optional",
+        "field_type": "textarea"
+      },
+      {
+        "label": "Faculty Advisor Name *",
+        "extracted_text": "Dr. Martin Brooks",
+        "required_status": "required",
+        "field_type": "text"
+      },
+      {
+        "label": "Faculty Advisor Email *",
+        "extracted_text": "",
+        "required_status": "required",
+        "field_type": "email"
+      },
+      {
+        "label": "Department Name",
+        "extracted_text": "Computer Science",
+        "required_status": "uncertain",
+        "field_type": "select"
+      },
+      {
+        "label": "Endorsement Date *",
+        "extracted_text": "2026-05-12",
+        "required_status": "required",
+        "field_type": "date"
+      }
+    ]
+  },
+  {
+    "sample_name": "05_camera_perspective_scan.png",
+    "document_category": "camera_perspective_png",
+    "expected_fields": [
+      {
+        "label": "Full Name *",
+        "extracted_text": "Priya Nair",
+        "required_status": "required",
+        "field_type": "text"
+      },
+      {
+        "label": "Date of Birth *",
+        "extracted_text": "1995-11-03",
+        "required_status": "required",
+        "field_type": "date"
+      },
+      {
+        "label": "Email Address *",
+        "extracted_text": "priya.nair@example.org",
+        "required_status": "required",
+        "field_type": "email"
+      },
+      {
+        "label": "Phone Number *",
+        "extracted_text": "555-018-4420",
+        "required_status": "required",
+        "field_type": "phone"
+      },
+      {
+        "label": "Home Address *",
+        "extracted_text": "18 Lakeview Terrace, Austin, TX 78701",
+        "required_status": "required",
+        "field_type": "address"
+      },
+      {
+        "label": "Alternate Phone (Optional)",
+        "extracted_text": "",
+        "required_status": "optional",
+        "field_type": "phone"
+      }
+    ]
+  }
+]
